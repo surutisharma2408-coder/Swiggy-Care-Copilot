@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Swiggy-care-copilot
 An end to end AI powered customer care system for refund risk prediction, ticket classsification, policy based RAG and intelligent support automation
@@ -69,3 +70,7 @@ Open http://127.0.0.1:8000/docs
 
 This project uses synthetic data and is intended for academic
 experimentation. Refund predictions are not actual refund approvals.
+=======
+# SwiggyCopilot.
+An AI-powered customer support copilot that predicts refund risk, classifies support tickets, retrieves answers from policy documents using RAG, and uses a tool-based agent with conversation memory.
+>>>>>>> f3b51f35a786d4103ac85cd48975b738736398ac
