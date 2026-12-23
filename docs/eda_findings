@@ -1,0 +1,37 @@
+# Exploratory Data Analysis
+
+## Objective
+Explore order and customer-support data to understand
+patterns relevant to refund risk.
+
+## Analysis Areas
+
+### Order Analysis
+- Distribution of order values
+- Delivery time distribution
+- Restaurant rating distribution
+- Order status distribution
+- Payment method distribution
+
+### Refund Analysis
+- Refund request frequency
+- Refund requests by order status
+- Delivery time and refund relationship
+- Restaurant rating and refund relationship
+
+### Ticket Analysis
+- Distribution of six ticket categories
+- Ticket category frequency
+- Common customer support issues
+
+## Data Preparation
+Duplicate records and missing values are inspected before
+performing exploratory analysis.
+
+## Key Observations
+Actual observations and numerical findings must be generated
+from the processed dataset. No unsupported statistics are reported.
+
+## Conclusion
+EDA helps identify important patterns and potential predictors
+for refund risk modelling.

@@ -1,0 +1,43 @@
+# Part E: Swiggy Care Copilot Agent
+
+## 1. Objective
+Develop a tool-using customer support agent that can
+handle refund risk and policy-related queries.
+
+## 2. Agent Architecture
+The agent uses deterministic intent routing to select
+the appropriate support tool.
+
+## 3. Available Tools
+
+### Refund Risk Prediction
+Uses the trained refund prediction model to estimate
+refund probability and risk level.
+
+### Policy Lookup
+Uses the Policy RAG system to retrieve relevant policy
+sections and return policy-grounded answers.
+
+## 4. Conversation Memory
+The session-based memory component stores:
+- Customer messages
+- Assistant responses
+- Message timestamps
+- Recent conversation context
+
+Memory can be saved and loaded from local JSON files.
+
+## 5. Tool Selection
+The agent selects tools using customer message keywords
+and the availability of order information.
+
+## 6. Privacy
+Conversation memory is stored locally in the project.
+Only synthetic assignment data should be used.
+
+## 7. Limitations
+The current agent uses deterministic keyword-based routing.
+It is not an autonomous language-model reasoning agent.
+
+## 8. Verification Status
+Implementation prepared. Runtime verification is pending.
